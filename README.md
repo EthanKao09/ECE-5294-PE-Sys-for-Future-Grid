@@ -1,26 +1,17 @@
-# Power Electronics and Systems for the Future Grid
+# Power Electronics and Systems for the Future Grid (ECE 5294)
 
-**ECE 5294 · Ethan Kao**
+## Final project: solid-state transformer for a 35 kV, 10 MW connection
 
-## Final project: solid-state transformer for a 35 kV, 10 MW grid connection
+With Elori Smile.
 
-*With Elori Smile*
+We sized a cascaded H-bridge solid-state transformer and simulated it in PLECS:
 
-Sized, designed and simulated a **cascaded H-bridge solid-state transformer**:
-
-- **Grid:** 35 kV line-to-line, 10 MW
-- **Modules:** 2 kV DC link per full-bridge module, modulation index 0.9
-- **Sizing result:** 16 modules per phase, 48 in total, about 208 kW each
-- **Verification:** simulated the front-end stage in PLECS, including FFT and harmonic analysis
-
-📄 [`Final Project/`](Final%20Project)
+- Each module has a 2 kV DC link and runs at a modulation index of 0.9.
+- That works out to 16 modules per phase, 48 total, at about 208 kW each.
+- The report also covers the front-end inverter simulation and an FFT/harmonics check.
 
 ## Other work
 
-| Folder | Topic |
-|---|---|
-| `Project 1` | Thermal models of a 3.3 kV Si IGBT vs. a SiC MOSFET in PLECS, team project |
-| `Project 2` | 2-level vs. 3-level inverters with LC filters (2 kHz switching), team project |
-| `HW 1` | Power electronics fundamentals |
-
-**Tech:** PLECS · power converter design · harmonic analysis
+- Project 1 (group): PLECS thermal models comparing a 3.3 kV Si IGBT and a SiC MOSFET
+- Project 2 (group): 2-level vs. 3-level inverters with LC filters
+- HW 1: homework
